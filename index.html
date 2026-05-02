@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — روزی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:   #1a3c6e;
+      --navy2:  #14305a;
+      --orange: #f97316;
+      --orange2:#ea6c0a;
+      --bg:     #f8f9fc;
+      --card:   #ffffff;
+      --text:   #1e293b;
+      --muted:  #64748b;
+      --border: #e2e8f0;
+      --radius: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    /* ── Hero header ── */
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, #0d2244 100%);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 80% 20%, rgba(249,115,22,.18) 0%, transparent 55%),
+        radial-gradient(ellipse at 10% 80%, rgba(249,115,22,.10) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 64px 24px 56px;
+      position: relative;
+      z-index: 1;
+    }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      background: var(--orange);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(249,115,22,.4);
+    }
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      color: #fff;
+    }
+    .logo-name .urdu {
+      font-family: 'Noto Nastaliq Urdu', 'DM Sans', serif;
+      font-size: 22px;
+      color: var(--orange);
+      margin-left: 4px;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 6vw, 52px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+    header h1 em {
+      font-style: normal;
+      color: var(--orange);
+    }
+    .header-meta {
+      font-size: 14px;
+      color: rgba(255,255,255,.6);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+      display: inline-block;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Intro card ── */
+    .intro-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #fff 100%);
+      border: 1.5px solid #bfdbfe;
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: var(--navy);
+      line-height: 1.7;
+    }
+    .intro-card strong { color: var(--navy2); }
+
+    /* ── Section ── */
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 34px;
+      margin-bottom: 20px;
+      transition: box-shadow .2s;
+    }
+    section:hover {
+      box-shadow: 0 4px 24px rgba(26,60,110,.07);
+    }
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px; height: 30px;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    section p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    section p:last-child { margin-bottom: 0; }
+
+    ul.policy-list {
+      list-style: none;
+      margin: 10px 0 12px;
+      padding: 0;
+    }
+    ul.policy-list li {
+      color: var(--muted);
+      font-size: 15px;
+      padding: 5px 0 5px 22px;
+      position: relative;
+    }
+    ul.policy-list li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 14px;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: #fff7ed;
+      border-left: 3px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: #7c3a00;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+      border-radius: var(--radius);
+      padding: 36px 34px;
+      color: #fff;
+      margin-top: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-card::after {
+      content: '';
+      position: absolute;
+      right: -30px; bottom: -30px;
+      width: 150px; height: 150px;
+      border-radius: 50%;
+      background: rgba(249,115,22,.15);
+    }
+    .contact-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+    .contact-card p { color: rgba(255,255,255,.7); font-size: 15px; }
+    .contact-card a {
+      display: inline-block;
+      margin-top: 18px;
+      background: var(--orange);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 15px;
+      transition: background .2s, transform .15s;
+      position: relative; z-index: 1;
+    }
+    .contact-card a:hover { background: var(--orange2); transform: translateY(-1px); }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    footer strong { color: var(--navy); }
+
+    @media (max-width: 600px) {
+      section { padding: 24px 20px; }
+      .contact-card { padding: 28px 20px; }
+      .header-inner { padding: 48px 20px 40px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-row">
+      <div class="logo-icon">💼</div>
+      <div class="logo-name">Roz<span class="urdu">ی</span></div>
+    </div>
+    <h1>Privacy <em>Policy</em></h1>
+    <div class="header-meta">
+      <span><span class="dot"></span>Effective: May 2, 2026</span>
+      <span><span class="dot"></span>Last updated: May 2, 2026</span>
+      <span><span class="dot"></span>Version 1.0</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    Welcome to <strong>روزی (Rozi)</strong> — a smart job matching platform connecting job seekers with employers in Pakistan. This Privacy Policy explains how we collect, use, and protect your personal information when you use our Android application and backend services. By using Rozi, you agree to the practices described below.
+  </div>
+
+  <section>
+    <h2><span class="section-num">1</span> Information We Collect</h2>
+    <p>We collect information you provide directly when you create an account or use the app:</p>
+    <ul class="policy-list">
+      <li>Full name, email address, and phone number (at registration)</li>
+      <li>Professional details: skills, work experience, education, certifications, projects, and languages</li>
+      <li>Profile links: GitHub URL, LinkedIn URL, and portfolio URL</li>
+      <li>Job listings posted by employers (title, description, location, salary range, shift type)</li>
+      <li>Job applications submitted by seekers, including optional cover letters</li>
+      <li>In-app notifications generated by the platform</li>
+    </ul>
+    <p>We do <strong>not</strong> collect financial information, payment details, or government-issued ID numbers.</p>
+  </section>
+
+  <section>
+    <h2><span class="section-num">2</span> How We Use Your Information</h2>
+    <p>Your information is used solely to provide and improve the Rozi service:</p>
+    <ul class="policy-list">
+      <li>To create and manage your account (seeker or employer)</li>
+      <li>To match job seekers with relevant listings using our skill-based algorithm</li>
+      <li>To generate professional PDF resumes from your saved resume data</li>
+      <li>To send in-app notifications about application status changes</li>
+      <li>To allow employers to review applicants and manage their job listings</li>
+      <li>To provide AI-powered career advice — your resume is sent to Groq AI only when you explicitly open the AI Career Advisor</li>
+    </ul>
+    <div class="highlight">
+      ⚡ Your resume data is only sent to the Groq AI service when you explicitly tap "AI Career Advisor." It is never shared with any other third party.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="section-num">3</span> Data Storage &amp; Security</h2>
+    <p>Your data is stored on secure cloud infrastructure:</p>
+    <ul class="policy-list">
+      <li>Backend hosted on <strong>Render</strong> (Singapore region) with HTTPS enforced on all connections</li>
+      <li>Database hosted on <strong>Neon</strong> (PostgreSQL) with SSL required for all connections</li>
+      <li>Passwords are hashed using <strong>BCrypt</strong> — plain-text passwords are never stored</li>
+      <li>All API requests are authenticated using <strong>JWT tokens</strong> that expire after 24 hours</li>
+      <li>PDF resumes are generated on-demand and never permanently stored on our servers</li>
+    </ul>
+    <p>While we implement industry-standard security measures, no system is completely immune to risk. We encourage you to use a strong, unique password.</p>
+  </section>
+
+  <section>
+    <h2><span class="section-num">4</span> Third-Party Services</h2>
+    <p>Rozi integrates with the following third-party services:</p>
+    <ul class="policy-list">
+      <li><strong>Groq API</strong> — used for the AI Career Advisor. Resume data is sent to Groq only when you open that feature. Groq's own privacy policy applies to that data.</li>
+      <li><strong>Render</strong> — cloud hosting provider for our backend server</li>
+      <li><strong>Neon</strong> — cloud PostgreSQL database provider</li>
+    </ul>
+    <p>We do not use Google Analytics, Facebook Pixel, advertising SDKs, or any tracking services. Rozi is completely <strong>ad-free</strong>.</p>
+  </section>
+
+  <section>
+    <h2><span class="section-num">5</span> Data Sharing</h2>
+    <p>We do not sell, rent, or trade your personal information. Your data is shared only in these limited cases:</p>
+    <ul class="policy-list">
+      <li>Your name and resume details are visible to employers when you apply for their job listings</li>
+      <li>Employer company profiles are visible to seekers browsing job listings</li>
+      <li>Resume data is sent to Groq AI only when you explicitly use the AI Career Advisor feature</li>
+    </ul>
+    <div class="highlight">
+      🔒 We will never sell your data to advertisers, data brokers, or any third parties.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="section-num">6</span> Your Rights</h2>
+    <p>You have the following rights regarding your data:</p>
+    <ul class="policy-list">
+      <li><strong>Access:</strong> View your profile and resume data at any time within the app</li>
+      <li><strong>Update:</strong> Edit your profile, resume, and account details at any time</li>
+      <li><strong>Deletion:</strong> Request deletion of your account and all associated data by contacting us</li>
+      <li><strong>Portability:</strong> Download your resume as a PDF at any time</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at the email address below.</p>
+  </section>
+
+  <section>
+    <h2><span class="section-num">7</span> Children's Privacy</h2>
+    <p>Rozi is not directed at individuals under the age of 16. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us immediately and we will delete that data promptly.</p>
+  </section>
+
+  <section>
+    <h2><span class="section-num">8</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of Rozi after any changes constitutes your acceptance of the updated policy.</p>
+    <p>For significant changes, we will notify users through an in-app notification.</p>
+  </section>
+
+  <div class="contact-card">
+    <h2>Questions or Concerns?</h2>
+    <p>If you have any questions about this Privacy Policy or how we handle your data, we're happy to help.</p>
+    <a href="mailto:privacy@rozi.app">Contact Us →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 <strong>روزی (Rozi)</strong> — Job Portal Resume Matching System. All rights reserved.</p>
+  <p style="margin-top:6px">Built for the Pakistani job market · Powered by AI · Hosted on Render &amp; Neon</p>
+</footer>
+
+</body>
+</html>
